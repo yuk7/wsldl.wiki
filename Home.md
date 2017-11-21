@@ -1,1 +1,1 @@
-Welcome to the ArchWSL wiki!
+Welcome to the WSL-DistroLauncher wiki!
