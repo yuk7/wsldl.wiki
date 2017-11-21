@@ -1,0 +1,22 @@
+# Use fakeroot
+fakeroot is using SYSV IPC by default.
+
+but WSL is not supported System V IPC call now.
+
+## Ubuntu or Debian or Fedora,etc...
+fakeroot-tcp is included in package.
+
+switch to use it.
+```bash
+# Ubuntu/Debian
+update-alternatives --set fakeroot /usr/bin/fakeroot-tcp
+```
+```bash
+# Fedora
+alternatives --config fakeroot
+```
+
+## Others (Build manually)
+configure with ```--with-ipc=tcp``` and build it.
+
+see:https://git.archlinux.org/svntogit/packages.git/tree/trunk/PKGBUILD?h=packages/fakeroot
