@@ -3,5 +3,5 @@
 
 In that case please reboot the computer or reboot LxssManager service.
 
-## Can installed only on C:
-WSL instance is can install to C: drive only.
+## Can installed only on system drive
+WSL instance is can install to system drive(C:) only.
