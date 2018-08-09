@@ -1,1 +1,1 @@
-Welcome to the WSL-DistroLauncher wiki!
+Welcome to the wsldl wiki!
