@@ -12,9 +12,15 @@ wsldl, version 19031200
 ```cmd
 >{InstanceName}.exe install
 ```
+
 2. with tarball
 ```cmd
 >{InstanceName}.exe install {fileName}
+```
+
+3. MS Compatibility (root mode install/silent)
+```cmd
+>{InstanceName}.exe install --root
 ```
 
 ### in Legacy <=19031900
