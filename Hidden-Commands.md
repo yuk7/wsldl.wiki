@@ -5,6 +5,13 @@ These are commands for distribution developers, so there is no need for document
 >{InstanceName}.exe version
 wsldl, version 19031200
 ```
+### isregd
+```cmd
+>{InstanceName}.exe isregd
+>echo %ERRORLEVEL%
+0
+```
+Returns 0 if registered instance.
 
 ## Install
 ### Install Option (Silent)
