@@ -6,16 +6,31 @@ These are commands for distribution developers, so there is no need for document
 wsldl, version 19031200
 ```
 
-## Installed
-### Silent Install
+## Install
+### Install Option (Silent)
+1. Install Only
+```cmd
+>{InstanceName}.exe install
+```
+2. with tarball
+```cmd
+>{InstanceName}.exe install {fileName}
+```
+
+### in Legacy <=19031900
+#### Silent Install (Deprecated)
 `{InstanceName}.exe silent` or `{InstanceName}.exe install --root`
 
 The latter was added for compatibility with MS launcher.
-### tgz
+#### tgz (Deprecated)
 ```cmd
 >{InstanceName}.exe tgz {filename}
 ```
 Install from the specified `.tar.gz`.
+
+## Installed
+### Run with arg
+`{InstanceName}.exe -c {commands}` and `{InstanceName}.exe /c {commands}` for MS launcher compatibility.
 ### Silent Cleanup
 ```cmd
 >{InstanceName}.exe clean -y
