@@ -32,7 +32,7 @@ Returns 0 if registered instance.
 
 ### in Legacy <=19031900
 #### Silent Install (Deprecated)
-`{InstanceName}.exe silent` or `{InstanceName}.exe install --root`
+`{InstanceName}.exe silent`
 
 The latter was added for compatibility with MS launcher.
 #### tgz (Deprecated)
